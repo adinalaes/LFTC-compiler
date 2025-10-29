@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1761742283 source:c:\tac\c_compiler\lexer.c
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdlib.h>
+	"lexer.h"
+	"utils.h"
+
+1761742304 c:\tac\c_compiler\lexer.h
+
+1761742371 c:\tac\c_compiler\utils.h
+	<stddef.h>
+
+1761742257 source:c:\tac\c_compiler\parser.c
+	<stdio.h>
+	<stdlib.h>
+	<stdarg.h>
+	<stdbool.h>
+	"lexer.h"
+	"parser.h"
+
+1761742330 c:\tac\c_compiler\parser.h
+	"lexer.h"
+
+1761742067 source:c:\tac\c_compiler\utils.c
+	<stdio.h>
+	<ctype.h>
+	<string.h>
+	<stdlib.h>
+	"lexer.h"
+	"utils.h"
+
